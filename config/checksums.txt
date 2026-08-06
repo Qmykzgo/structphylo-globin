@@ -1,0 +1,3 @@
+# filename  checksum_algo  checksum
+config/accessions.csv  sha256  60f1741198615ec09fef4e5cc3e99a83a66c42c7939789b35c73c236372a8578
+config/params.yaml  sha256  2c3d0c152c558b7e21785735058d0f1d245a14b21a55b42319ad9a5bb565c626

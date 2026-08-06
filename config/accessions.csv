@@ -1,0 +1,31 @@
+common_name,organism,kingdom,fold_class,uniprot_accession,notes
+Hemoglobin subunit alpha,Homo sapiens (Human),Animalia,3/3 (M/F globin),P69905,classic O2-transport globin
+Hemoglobin subunit beta,Homo sapiens (Human),Animalia,3/3 (M/F globin),P68871,classic O2-transport globin
+Myoglobin,Physeter macrocephalus (sperm whale),Animalia,3/3 (M/F globin),P02185,first protein structure solved by X-ray crystallography (Kendrew 1958)
+Neuroglobin,Homo sapiens (Human),Animalia,3/3,Q9NPG2,hexacoordinate; neuronal protection
+Cytoglobin,Homo sapiens (Human),Animalia,3/3,Q8WWM9,hexacoordinate; near-ubiquitous tissue expression
+Leghemoglobin C2,Glycine max (soybean),Plantae,3/3,P02236,root-nodule O2 buffering; symbiotic nitrogen fixation
+Vitreoscilla hemoglobin (VHb),Vitreoscilla stercoraria,Bacteria,3/3,P04252,first bacterial hemoglobin ever discovered (Webster 1966)
+Truncated hemoglobin N (GlbN/trHbN),Mycobacterium tuberculosis,Bacteria,2/2 (Group I / TrHb1),P9WN25,different fold subclass -- deliberate structural outlier / stress-test case
+Myoglobin,Homo sapiens (Human),Animalia,3/3 (M/F globin),P02144,human myoglobin
+Neuroglobin,Danio rerio (Zebrafish),Animalia,3/3,Q90YJ2,zebrafish neuroglobin
+Cytoglobin-2,Danio rerio (Zebrafish),Animalia,3/3,Q575S8,zebrafish cytoglobin-2
+Hemoglobin subunit beta-1,Danio rerio (Zebrafish),Animalia,3/3,Q90486,zebrafish hemoglobin beta-1
+Globin-like protein 26,Caenorhabditis elegans,Animalia,3/3,Q22663,invertebrate globin-like protein
+Non-symbiotic hemoglobin 2,Oryza sativa (Rice),Plantae,3/3,O04985,rice phytoglobin 1.2
+Non-symbiotic hemoglobin 1,Oryza sativa (Rice),Plantae,3/3,O04986,rice phytoglobin 1.1
+Non-symbiotic hemoglobin 1,Arabidopsis thaliana,Plantae,3/3,O24520,Arabidopsis phytoglobin 1
+Flavohemoprotein,Saccharomyces cerevisiae (Yeast),Fungi,3/3,P39676,yeast flavohemoglobin
+Flavohemoprotein B,Dictyostelium discoideum,Fungi,3/3,Q54D73,slime mold flavohemoglobin B
+Flavohemoprotein,Bacillus subtilis,Bacteria,3/3,P49852,Bacillus subtilis flavohemoglobin
+Two-on-two hemoglobin-3,Arabidopsis thaliana,Plantae,2/2,Q67XG0,plant 2/2 truncated hemoglobin
+Group 2 truncated hemoglobin 3-2,Lotus japonicus,Plantae,2/2,I3SAV1,plant truncated hemoglobin 3-2
+Group 1 truncated hemoglobin trHbN,Paramecium caudatum,Protista,2/2,P15160,protist 2/2 truncated hemoglobin
+Group 1 truncated hemoglobin,Tetrahymena pyriformis,Protista,2/2,P17724,protist 2/2 truncated hemoglobin
+Group 2 truncated hemoglobin GlbO,Mycobacterium tuberculosis,Bacteria,2/2,P9WN23,bacterial 2/2 truncated hemoglobin GlbO
+Group 2 truncated hemoglobin YjbI,Bacillus subtilis,Bacteria,2/2,O31607,bacterial 2/2 truncated hemoglobin YjbI
+Group 1 truncated hemoglobin GlbN,Synechocystis sp. PCC 6803,Bacteria,2/2,P73925,cyanoglobin
+Group 3 truncated hemoglobin ctb,Campylobacter jejuni,Bacteria,2/2,Q0PB48,group 3 bacterial truncated hemoglobin
+Group 1 truncated hemoglobin GlbN,Nostoc commune,Bacteria,2/2,Q00812,cyanoglobin
+Group 1 truncated hemoglobin GlbN,Nostoc sp.,Bacteria,2/2,P52335,cyanoglobin
+Group 1 truncated hemoglobin GlbN,Mycolicibacterium smegmatis,Bacteria,2/2,P0A594,mycobacterial truncated hemoglobin

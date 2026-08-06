@@ -1,0 +1,27 @@
+name: structphylo-globin
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # Not hard-pinned to exact patch/build versions - see docs/decisions.md.
+  # Recommended flow once you can actually solve this (needs network access
+  # this scaffold's sandbox didn't have):
+  #   1. mamba env create -f envs/environment.yml
+  #   2. mamba env export --no-builds > envs/environment.lock.yml
+  #   3. commit environment.lock.yml alongside this file
+  - python=3.11
+  - biopython
+  - mafft
+  - trimal
+  - iqtree=2.*          # swap to iqtree=3.* for concordance factors - docs/decisions.md
+  - fasttree
+  - foldseek
+  - pandas
+  - numpy
+  - matplotlib
+  - scipy
+  - pyyaml
+  - pip
+  - pip:
+      - ete3
+      - requests

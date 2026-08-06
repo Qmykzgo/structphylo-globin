@@ -1,0 +1,35 @@
+# Parameters for structphylo-globin.
+# Keep this in sync with docs/methods_spec.md - don't leave silent defaults
+# undocumented (see docs/decisions.md for the open decisions referenced below).
+
+assay: "comparative-structural-phylogenetics"
+
+protein_family:
+  pfam: "PF00042"        # Globin
+  interpro: "IPR000971"  # Globin family
+
+sequence_branch:
+  aligner: "mafft"
+  mafft_method: "linsi"      # accurate mode; fine while the seed set is <200 seqs
+  trimmer: "trimal"
+  trimal_method: "automated1"
+  tree_tool: "iqtree2"        # open decision: iqtree2 vs iqtree3 - docs/decisions.md
+  model: "TEST"                # automatic protein model selection
+  bootstrap: 1000
+
+structure_branch:
+  structure_db: "alphafold_db"
+  alphafold_db_version: "v4"
+  alphafold_api: "https://alphafold.ebi.ac.uk/api/prediction/{uniprot_accession}"
+  structural_aligner: "foldseek"
+  structural_alphabet: "3di"
+  tree_build_method: "both"     # NJ-on-distance-matrix, ML-on-3Di-alignment, or both
+
+qc_thresholds:
+  min_mean_plddt: 70           # exclude/flag AlphaFold models below this
+  min_seq_length_aa: 100       # sanity check against fragments/mispredictions
+
+comparison:
+  tree_distance_metric: "robinson_foulds_normalized"
+  concordance_factors: true    # requires iqtree3 - see docs/decisions.md
+  taxonomy_source: "ete3.NCBITaxa"

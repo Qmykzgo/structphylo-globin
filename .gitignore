@@ -1,0 +1,24 @@
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+.nextflow*
+work/
+.DS_Store
+
+# structphylo-globin additions: structure files / large binary DBs
+*.cif
+*.pdb
+*.bcif
+foldseek_db*
+.foldtree_cache/
+data/external/alphafold/*
+!data/external/.gitkeep
+
+# Ignore Windows NTFS Zone.Identifier streams
+*Zone.Identifier*
+*:Zone.Identifier
